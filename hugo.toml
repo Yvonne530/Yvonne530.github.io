@@ -1,0 +1,4 @@
+baseURL = "https://yvonne530.github.io/"
+locale = "en-us"
+title = "Yvonne's Tech Notes"
+theme = "PaperMod"
